@@ -1,16 +1,11 @@
 <?php
-// P7: penggunaan GET
-if (isset($_GET['nama'])) {
- $nama = $_GET['nama'];
- echo "Nama yang diterima: " . htmlspecialchars($nama, ENT_QUOTES, 'UTF-8');
-}
-
 // P6: PHP dasar dan pemrograman sisi peladen
 // Bagian 1: Variabel dan konstanta
 $nim = "2611500020";
 $namaMahasiswa = "muhammad aldi";
 $programStudi = "TI";
 $tahunAkademik = "2026/2027";
+$semester = 1;
 $ipk = 3.75;
 $statusAktif = true;
 $catatanTambahan = null;
